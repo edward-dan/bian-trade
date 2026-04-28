@@ -1,0 +1,7 @@
+{
+  "name": "STRIKER_V1",
+  "params": {
+    "fast_period": 9,
+    "slow_period": 21
+  }
+}

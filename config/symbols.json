@@ -1,0 +1,14 @@
+{
+  "symbols": [
+    {
+      "symbol": "ETHUSDT",
+      "enabled": true,
+      "timeframe": "1m"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "enabled": true,
+      "timeframe": "1m"
+    }
+  ]
+}
